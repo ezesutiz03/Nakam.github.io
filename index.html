@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAKAMA Style - Tienda de Ropa Urbana</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader Inicial -->
+    <div id="loader">
+        <div class="loader-logo">NAKAMA<span>Style</span></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">NAKAMA Style</div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#products">Productos</a></li>
+                <li><a href="#features">Ventajas</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="hero">
+        <div class="hero-content">
+            <p class="hero-description"></p>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <div class="container">
+
+        <!-- Novedades -->
+        <h2 class="section-title" id="products">Novedades</h2>
+        <section class="products">
+            <!-- Productos se cargarán con JS -->
+        </section>
+
+        <!-- Ventajas -->
+        <h2 class="section-title" id="features">Por Qué Elegirnos</h2>
+        <section class="features">
+            <div class="feature">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Envíos Rápidos</h3>
+                <p>Entregas en todo el país en 24-48 horas.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-undo"></i>
+                <h3>Devoluciones Fáciles</h3>
+                <p>30 días para cambiar o devolver sin costo.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-credit-card"></i>
+                <h3>Pagos Seguros</h3>
+                <p>Múltiples opciones, incluyendo WhatsApp para pedidos directos.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Carrito -->
+    <button class="cart-toggle" onclick="toggleCart()">
+        <i class="fas fa-shopping-cart"></i>
+    </button>
+    <aside class="cart" id="cart">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-cart"></i> Carrito</h2>
+            <button class="close-cart" onclick="toggleCart()">&times;</button>
+        </div>
+        <div id="cart-items"></div>
+        <div class="total" id="total">Total: $0</div>
+        <a href="#" id="whatsapp-link" class="whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i> Enviar Pedido por WhatsApp
+        </a>
+    </aside>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-links">
+            <a href="#home">Inicio</a>
+            <a href="#products">Productos</a>
+            <a href="#features">Ventajas</a>
+            <a href="mailto:info@NAKAMAstyle.com">Contacto</a>
+            <a href="tel:+5493764714616">Llamar</a>
+        </div>
+        <p>&copy; 2025 NAKAMA Style. Inspirado en la moda urbana argentina. | Envíos nacionales | WhatsApp: +54 9 3764714616</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
